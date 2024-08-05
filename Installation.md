@@ -1,4 +1,4 @@
-This repository is intended to be used as a GitHub Action, invoked whenever a GitHub wiki page is updated.
+This repository is intended to be used as a [GitHub Action][2], invoked whenever a [GitHub wiki][1] page is updated.
 The code consists of two separate Python scripts, one for TOC, the other for backlinks.
 To use this code in your repository, add a GitHub workflow like this:
 
@@ -45,3 +45,6 @@ jobs:
 ```
 
 Then, whenever you edit a wiki page, the scripts run and update your TOC and backlinks sections in all pages where you added the placeholders.
+
+[1]: https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis
+[2]: https://github.com/features/actions
