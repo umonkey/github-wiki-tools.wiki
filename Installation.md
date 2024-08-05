@@ -35,6 +35,8 @@ jobs:
         uses: umonkey/github-wiki-tools@v2.2
         with:
           path: wiki
+          toc_header: "**Table of Contents:**"
+          backlinks_header: "## Pages that link here"
 
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v4
